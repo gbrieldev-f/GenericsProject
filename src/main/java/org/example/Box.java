@@ -12,6 +12,10 @@ public class Box<T>{
         itens.add(item);
     }
 
+    public void removeItem(T item){
+        itens.remove(item);
+    }
+
     public void showItem(){
         for(T item : itens){
             System.out.println(item.toString());
